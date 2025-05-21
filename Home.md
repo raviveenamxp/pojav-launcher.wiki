@@ -1,6 +1,5 @@
 Welcome to the pojav-launcher wiki!
-
-[PojavLauncher](Pojav-Launcher.com) works by allowing Android and iOS devices to run the **Java Edition** of Minecraft, which normally is only available for desktop operating systems. It does this by combining several technical components that emulate or adapt desktop Java environments for mobile platforms.
+[Pojav-Launcher.com](Pojav-Launcher.com) works by allowing Android and iOS devices to run the **Java Edition** of Minecraft, which normally is only available for desktop operating systems. It does this by combining several technical components that emulate or adapt desktop Java environments for mobile platforms.
 
 ---
 
